@@ -1,0 +1,2 @@
+DuckDB:  0.15s
+pandas:  1.20s
